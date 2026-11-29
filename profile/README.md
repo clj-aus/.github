@@ -27,19 +27,19 @@ couldn't make the night.
 
 ## Next session
 
-**clj-aus #2: Jolt since September, and Clojure on the Wii**<br>
-Tuesday 24 November 2026, 7:00–8:30pm AEDT, online.
+**clj-aus #3**<br>
+Second week of December 2026, date and venue to come.
 
-A quick tour of what [Jolt](https://github.com/jolt-lang/jolt) can do now
-without a JVM, then Clojure running on a Nintendo Wii: four games played
-live, and the whole project going open source on the night. Lightning talks
-are open too, so sign up by Saturday 21 November.
+We'd like to meet face to face this time and we're working on a venue in
+Sydney. It will still be streamed for everyone else. Follow the group on
+Meetup to hear when the date is set.
 
-[**RSVP →**](https://www.meetup.com/clojure-australia/events/317297998/)
+[**Follow on Meetup →**](https://www.meetup.com/clojure-australia/)
 
-Missed #1? The notes for
-[Three native Clojures, one C game library](https://github.com/clj-aus/meetings/tree/main/2026-09-16-three-native-clojures)
-are in the archive.
+Missed #2? The notes for
+[Jolt since September, and Clojure on the Wii](https://github.com/clj-aus/meetings/tree/main/2026-11-24-jolt-and-clojure-on-the-wii)
+are in the archive, and the code is at
+[b12n-oss/wii-jolt](https://github.com/b12n-oss/wii-jolt).
 
 ## What we cover
 
