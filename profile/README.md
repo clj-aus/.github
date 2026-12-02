@@ -27,12 +27,13 @@ couldn't make the night.
 
 ## Next session
 
-**clj-aus #3**<br>
-Second week of December 2026, date and venue to come.
+**clj-aus #3: ECA in a Clojure workflow, and the Jolt year in review**<br>
+Thursday 17 December 2026, 7:00 to 8:30pm AEDT, online.
 
-We'd like to meet face to face this time and we're working on a venue in
-Sydney. It will still be streamed for everyone else. Follow the group on
-Meetup to hear when the date is set.
+Crispin Wellington joins from Perth to show how he uses ECA, the Editor Code
+Assistant, in his day-to-day Clojure work. Then we look back at what's new
+around Jolt since the Wii night, with room for lightning talks. We may add a
+Sydney room to watch together, and we'll say so on Meetup if we do.
 
 [**Follow on Meetup →**](https://www.meetup.com/clojure-australia/)
 
