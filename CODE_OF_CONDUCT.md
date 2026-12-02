@@ -1,6 +1,6 @@
 # clj-aus Code of Conduct
 
-clj-aus is Australia's Clojure meetup. Everyone is welcome here — whether you
+clj-aus is Australia's Clojure meetup. Everyone is welcome here, whether you
 ship Clojure in production, tinker on weekends, or have never written a
 parenthesis in anger.
 

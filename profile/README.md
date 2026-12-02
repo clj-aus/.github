@@ -17,7 +17,7 @@ Monthly · Hybrid · In person in Sydney, streamed nationwide
 ## Why this exists
 
 Australia doesn't currently have an active Clojure user group in any city.
-Sydney had one — it went quiet when nobody kept it running. clj-aus is the
+Sydney had one, but it went quiet when nobody kept it running. clj-aus is the
 restart, built national from the start: any single Australian city is thin
 on its own, but the country together is not.
 
@@ -66,7 +66,7 @@ comments.
 | [`brand`](https://github.com/clj-aus/brand) | Logos and media |
 
 Everything here is open source on purpose. A meetup shouldn't depend on one
-person's account staying alive — that's how the last one was lost.
+person's account staying alive, because that's how the last one was lost.
 
 ## Code of Conduct
 
