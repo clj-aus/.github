@@ -35,7 +35,7 @@ Assistant, in his day-to-day Clojure work. Then we look back at what's new
 around Jolt since the Wii night, with room for lightning talks. We may add a
 Sydney room to watch together, and we'll say so on Meetup if we do.
 
-[**Follow on Meetup →**](https://www.meetup.com/clojure-australia/)
+[**RSVP on Meetup →**](https://www.meetup.com/clojure-australia/events/317696230/)
 
 Missed #2? The notes for
 [Jolt since September, and Clojure on the Wii](https://github.com/clj-aus/meetings/tree/main/2026-11-24-jolt-and-clojure-on-the-wii)
