@@ -27,8 +27,16 @@ couldn't make the night.
 
 ## Next session
 
-**clj-aus #4: date to be announced.** We'll post the date and the talks
+**clj-aus #4: agenda to be published**<br>
+Monday 25 January 2027. We'll post the time and the talks
 [on Meetup](https://www.meetup.com/clojure-australia/) once they're set.
+
+**clj-aus #5: Chris McCormick, topic to be confirmed**<br>
+Monday 22 February 2027. [Chris](https://github.com/chr15m) is an independent
+software developer who builds a lot in ClojureScript, including
+[Sitefox](https://github.com/chr15m/sitefox) and
+[Eucalypt](https://github.com/chr15m/eucalypt), and runs the daily roguelike
+[Rogule](https://rogule.com).
 
 Missed #3? Crispin Wellington showed how he uses ECA, the Editor Code
 Assistant, in his Clojure work.
