@@ -27,10 +27,13 @@ night.
 
 ## Next session
 
-**clj-aus #4: agenda to be published**<br>
-Monday 25 January 2027, 7:00 to 8:30pm AEDT, online. We'll post the talks
-[on Meetup](https://www.meetup.com/clojure-australia/) once they're set. We can
-keep going until 9:00pm if people are keen.
+**clj-aus #4: call for speakers, with the Jolt year in review as backup**<br>
+Monday 25 January 2027, 7:00 to 8:30pm AEDT, online. We're looking for a
+guest speaker, so if you have something to show,
+[open an issue](https://github.com/clj-aus/meetings/issues). If nobody's lined up
+in time, we'll look back at the year in Jolt, Clojure on Chez Scheme. We can keep
+going until 9:00pm if people are keen. Details will be
+[on Meetup](https://www.meetup.com/clojure-australia/).
 
 **clj-aus #5: Chris McCormick, topic to be confirmed**<br>
 Monday 22 February 2027, 7:00 to 8:30pm AEDT, online. [Chris](https://github.com/chr15m) is an independent
