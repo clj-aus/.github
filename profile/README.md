@@ -28,11 +28,11 @@ couldn't make the night.
 ## Next session
 
 **clj-aus #4: agenda to be published**<br>
-Monday 25 January 2027. We'll post the time and the talks
+Monday 25 January 2027, online. We'll post the time and the talks
 [on Meetup](https://www.meetup.com/clojure-australia/) once they're set.
 
 **clj-aus #5: Chris McCormick, topic to be confirmed**<br>
-Monday 22 February 2027. [Chris](https://github.com/chr15m) is an independent
+Monday 22 February 2027, online. [Chris](https://github.com/chr15m) is an independent
 software developer who builds a lot in ClojureScript, including
 [Sitefox](https://github.com/chr15m/sitefox) and
 [Eucalypt](https://github.com/chr15m/eucalypt), and runs the daily roguelike
