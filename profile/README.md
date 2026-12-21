@@ -4,7 +4,7 @@
 
 **Australia's Clojure meetup**
 
-Monthly · Hybrid · In person in Sydney, streamed nationwide
+Monthly · Online for now
 
 [Meetup](https://www.meetup.com/clojure-australia/) ·
 [Website](https://clj-aus.github.io) ·
@@ -21,9 +21,9 @@ Sydney had one, but it went quiet when nobody kept it running. clj-aus is the
 restart, built national from the start: any single Australian city is thin
 on its own, but the country together is not.
 
-We meet monthly. In person in Sydney, streamed for everyone else, and every
-session recorded and published so the archive is worth something even if you
-couldn't make the night.
+Monthly and online for now, with in-person sessions in Sydney once we have a
+venue. Every session is recorded, so you can catch up if you couldn't make the
+night.
 
 ## Next session
 
