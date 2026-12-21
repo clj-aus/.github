@@ -29,7 +29,8 @@ night.
 
 **clj-aus #4: agenda to be published**<br>
 Monday 25 January 2027, 7:00 to 8:30pm AEDT, online. We'll post the talks
-[on Meetup](https://www.meetup.com/clojure-australia/) once they're set.
+[on Meetup](https://www.meetup.com/clojure-australia/) once they're set. We can
+keep going until 9:00pm if people are keen.
 
 **clj-aus #5: Chris McCormick, topic to be confirmed**<br>
 Monday 22 February 2027, 7:00 to 8:30pm AEDT, online. [Chris](https://github.com/chr15m) is an independent
